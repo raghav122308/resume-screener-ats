@@ -3,7 +3,6 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import cast
 
 import pandas as pd
 import streamlit as st
@@ -466,7 +465,7 @@ def render_app() -> None:
             result = screen_resumes(
                 job=job,
                 resumes=resumes,
-                engine=cast(EngineRequested, engine),
+                engine=engine,
                 weights=weights,
                 shortlist_threshold=float(shortlist_threshold),
                 blind_screening=blind_screening,

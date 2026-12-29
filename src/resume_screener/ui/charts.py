@@ -2,13 +2,15 @@
 
 from __future__ import annotations
 
+from typing import Any
+
 import altair as alt
 import pandas as pd
 
 from resume_screener.models import CandidateMatch, ScreeningResult
 
 
-def build_score_breakdown_chart(result: ScreeningResult) -> alt.Chart:
+def build_score_breakdown_chart(result: ScreeningResult) -> Any:
     """Build a weighted component-contribution horizontal bar chart across candidates."""
     norm = result.weights.normalized()
     rows: list[dict[str, object]] = []
@@ -75,7 +77,7 @@ def build_score_breakdown_chart(result: ScreeningResult) -> alt.Chart:
     )
 
 
-def build_category_coverage_chart(match: CandidateMatch) -> alt.Chart:
+def build_category_coverage_chart(match: CandidateMatch) -> Any:
     """Build a horizontal bar chart showing skill coverage % per taxonomy category."""
     rows = [
         {
@@ -98,7 +100,7 @@ def build_category_coverage_chart(match: CandidateMatch) -> alt.Chart:
     )
 
 
-def build_skill_gap_heatmap(result: ScreeningResult) -> alt.Chart:
+def build_skill_gap_heatmap(result: ScreeningResult) -> Any:
     """Build a candidate-by-skill matrix highlighting matched and missing JD skills."""
     skills = [
         *((skill, "Required") for skill in result.job.required_skills),
