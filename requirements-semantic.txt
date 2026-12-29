@@ -1,0 +1,8 @@
+# Optional semantic embedding backend (sentence-transformers + PyTorch).
+# Install with: pip install -r requirements.txt -r requirements-semantic.txt
+sentence-transformers==5.7.0
+torch==2.13.0
+transformers==5.15.0
+huggingface-hub==1.26.1
+tokenizers==0.22.2
+safetensors==0.8.0

@@ -1,0 +1,18 @@
+Senior NLP Engineer
+Location: Bengaluru / Hybrid (Synthetic Sample Role)
+
+About the Role
+We are building semantic search, document intelligence, and resume matching pipelines that process millions of text records with low latency and high accuracy.
+
+Required Qualifications
+- 4+ years of hands-on experience in Python and production Machine Learning / NLP.
+- Strong expertise in Natural Language Processing, Sentence Transformers, Hugging Face Transformers, PyTorch, and text similarity / information retrieval.
+- Experience with scikit-learn, semantic search, embeddings, and vector databases (FAISS, Qdrant, or Milvus).
+- Proficiency with SQL, PostgreSQL, REST APIs, FastAPI, Docker, and Git.
+- Experience writing automated unit and integration tests using pytest and maintaining CI/CD pipelines (GitHub Actions).
+- Bachelor's or Master's degree in Computer Science, Data Science, or a related field.
+
+Preferred Qualifications
+- Familiarity with spaCy, BM25 / hybrid search, LangChain, or Large Language Models (LLM) evaluation.
+- Experience deploying ML services on AWS or GCP with Kubernetes, MLflow, and Prometheus monitoring.
+- Experience building interactive evaluation demos with Streamlit.

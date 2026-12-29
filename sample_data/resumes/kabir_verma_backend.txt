@@ -1,0 +1,24 @@
+Kabir Verma
+Email: kabir.verma@example.com
+Phone: +91-00000-00004
+GitHub: https://github.com/example-kabir-verma
+
+Summary
+Full-Stack Python Developer with 3.5 years of experience delivering REST APIs, React web apps, and containerized backend services.
+
+Technical Skills
+Python, FastAPI, Django, REST API, GraphQL, PostgreSQL, SQL, Redis, JavaScript, TypeScript, React, HTML, CSS, Node.js, Docker, Kubernetes, AWS, Git, GitHub Actions, CI/CD, pytest, Prometheus, OAuth
+
+Experience
+Full-Stack Developer | Sample Web Platform
+Jan 2023 - Present
+- Built FastAPI and Django microservices with PostgreSQL, Redis caching, and OAuth authentication.
+- Developed responsive dashboards using React, TypeScript, JavaScript, HTML, and CSS.
+- Deployed services to AWS Kubernetes with Docker, Prometheus alerts, and GitHub Actions CI/CD.
+
+Backend Developer | Demo Software House
+Jun 2021 - Dec 2022
+- Implemented GraphQL and REST API endpoints tested thoroughly with pytest.
+
+Education
+Bachelor of Technology in Software Engineering, Example Technical University, 2021

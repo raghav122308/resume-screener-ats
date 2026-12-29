@@ -1,0 +1,25 @@
+Meera Iyer
+Email: meera.iyer@example.com
+Phone: +91-00000-00003
+LinkedIn: https://linkedin.com/in/example-meera-iyer
+
+Summary
+Data & Analytics Engineer with 4.5 years of experience architecting ETL/ELT pipelines, star-schema data warehouses, and automated SQL data-quality checks.
+
+Technical Skills
+Python, SQL, PostgreSQL, dbt, Apache Airflow, Snowflake, BigQuery, pandas, PySpark, Kafka, Docker, AWS, GCP, Terraform, Git, GitHub Actions, CI/CD, pytest, SQLFluff, Streamlit, Tableau, Redis
+
+Experience
+Senior Data Engineer | Example Cloud Data Inc.
+Apr 2022 - Present
+- Designed star-schema data warehouse models in Snowflake and PostgreSQL orchestrated via Apache Airflow and dbt.
+- Enforced automated SQL data-quality checks and SQLFluff linting inside GitHub Actions CI/CD pipelines.
+- Built streaming ingestion pipelines with PySpark and Kafka plus Terraform infrastructure on GCP and AWS.
+
+Data Engineer | Demo Metrics Pvt Ltd
+Jun 2020 - Mar 2022
+- Migrated batch pandas ETL jobs into containerized Docker workloads with pytest integration tests.
+- Created self-serve Tableau and Streamlit monitoring dashboards for business stakeholders.
+
+Education
+Bachelor of Engineering in Information Technology, Example University, 2020

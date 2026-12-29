@@ -1,0 +1,27 @@
+Priya Nair
+Email: priya.nair@example.com
+Phone: +91-00000-00001
+GitHub: https://github.com/example-priya-nair
+LinkedIn: https://linkedin.com/in/example-priya-nair
+
+Summary
+Senior NLP Engineer with 5.5 years of experience designing semantic search, embeddings, and document classification systems in Python and PyTorch.
+
+Technical Skills
+Python, Natural Language Processing, Sentence Transformers, Hugging Face, Transformers, PyTorch, spaCy, scikit-learn, FAISS, Qdrant, BM25, Large Language Models, Information Retrieval, FastAPI, REST API, SQL, PostgreSQL, Docker, Kubernetes, AWS, MLflow, Streamlit, Git, GitHub Actions, CI/CD, pytest, Prometheus
+
+Experience
+Senior NLP Engineer | Example Search Labs
+Jan 2023 - Present
+- Built hybrid BM25 + Sentence Transformers retrieval pipeline improving top-5 recall by 19%.
+- Served Hugging Face embedding models via FastAPI and Docker on AWS EKS (Kubernetes) with Prometheus monitoring and MLflow model tracking.
+- Automated unit and integration tests with pytest in GitHub Actions CI/CD.
+
+Machine Learning Engineer | Synthetic Text Systems
+Jun 2020 - Dec 2022
+- Developed named-entity recognition and text similarity services using spaCy, PyTorch, and scikit-learn.
+- Indexed 4M+ documents in FAISS and Qdrant backed by PostgreSQL metadata tables.
+- Built internal error-analysis dashboards in Streamlit.
+
+Education
+Master of Science in Computer Science (NLP Focus), Example Institute of Technology, 2020

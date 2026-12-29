@@ -1,0 +1,25 @@
+Aarav Sharma
+Email: aarav.sharma@example.com
+Phone: +91-00000-00002
+GitHub: https://github.com/example-aarav-sharma
+
+Summary
+Machine Learning Engineer with 4 years of production experience in Python, NLP pipelines, vector search, and API development.
+
+Technical Skills
+Python, Machine Learning, Natural Language Processing, PyTorch, Hugging Face, Sentence Transformers, scikit-learn, pandas, NumPy, FAISS, SQL, PostgreSQL, FastAPI, REST API, Docker, Git, GitHub Actions, CI/CD, pytest
+
+Experience
+Machine Learning Engineer | Demo Analytics Corp
+Jul 2022 - Present
+- Deployed document clustering and semantic similarity microservices using Sentence Transformers, FastAPI, and Docker.
+- Built candidate ranking and text classification experiments with PyTorch, Hugging Face, and scikit-learn.
+- Wrote PostgreSQL feature queries and maintained pytest test suites in GitHub Actions.
+
+Data Scientist | Sample AI Studio
+Jun 2021 - Jun 2022
+- Built TF-IDF and cosine similarity baseline models for duplicate ticket detection.
+- Analyzed model precision/recall metrics with pandas and NumPy.
+
+Education
+Bachelor of Technology in Computer Science, Example Engineering College, 2021

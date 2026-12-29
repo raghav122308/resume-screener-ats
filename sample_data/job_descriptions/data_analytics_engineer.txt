@@ -1,0 +1,17 @@
+Data & Analytics Engineer
+Location: Pune / Remote (Synthetic Sample Role)
+
+About the Role
+Join our data platform team to build reliable ELT/ETL pipelines, enforce automated data-quality checks, and power self-serve analytics dashboards.
+
+Required Qualifications
+- 3+ years of experience with Python, SQL, PostgreSQL, and dimensional data modeling (star schema, ETL/ELT).
+- Hands-on experience with dbt, Apache Airflow, pandas, and data quality validation frameworks.
+- Strong foundation in cloud data warehouses (Snowflake or BigQuery) and AWS or GCP storage.
+- Experience with Docker, Git, CI/CD, GitHub Actions, and pytest.
+- Bachelor's degree in Computer Science, Statistics, or Engineering.
+
+Preferred Qualifications
+- Experience with PySpark, Kafka, Redis, or Terraform.
+- Exposure to BI visualization with Streamlit, Tableau, or Power BI.
+- Experience with SQLFluff linting and automated schema migrations.

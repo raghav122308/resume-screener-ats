@@ -1,0 +1,16 @@
+Full-Stack Python Developer
+Location: Remote (Synthetic Sample Role)
+
+About the Role
+Build and operate customer-facing web applications and backend APIs with clean testing, security hygiene, and reliable deployment workflows.
+
+Required Qualifications
+- 2+ years of experience with Python, FastAPI or Django, REST APIs, and PostgreSQL.
+- Frontend proficiency with JavaScript, TypeScript, React, HTML, and CSS.
+- Strong knowledge of Git, Docker, SQL, automated testing with pytest, and CI/CD (GitHub Actions).
+- Bachelor's degree in Computer Science or equivalent practical experience.
+
+Preferred Qualifications
+- Experience with Redis, GraphQL, Kubernetes, and AWS.
+- Knowledge of Streamlit or Node.js for rapid internal tooling.
+- Familiarity with security scanning, OAuth, and observability tools like Prometheus.

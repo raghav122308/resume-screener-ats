@@ -1,0 +1,44 @@
+name: Bug Report
+description: Report a bug or unexpected behavior using synthetic reproduction data.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** attach real resumes, personal emails, phone numbers, or API keys.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear summary of the bug and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run `streamlit run app.py`
+        2. Select engine ...
+        3. Upload synthetic file ...
+    validations:
+      required: true
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Scoring Engine
+      options:
+        - auto
+        - hybrid
+        - semantic
+        - lexical
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Python 3.12, Windows 11 / Ubuntu 24.04"
+    validations:
+      required: true
