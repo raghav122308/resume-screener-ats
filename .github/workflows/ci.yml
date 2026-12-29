@@ -117,7 +117,7 @@ jobs:
 
       - name: Upload coverage artifact
         if: matrix.python-version == '3.12'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: coverage-xml
           path: coverage.xml
@@ -146,7 +146,7 @@ jobs:
         run: python scripts/run_dwh_checks.py --output reports/dwh_report.json
 
       - name: Upload data-quality report
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dwh-quality-report
           path: reports/dwh_report.json
@@ -171,7 +171,7 @@ jobs:
         run: python -m build
 
       - name: Upload built distributions
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dist-artifacts
           path: dist/
