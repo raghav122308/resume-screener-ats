@@ -4,5 +4,5 @@ sentence-transformers==5.7.0
 torch==2.13.0
 transformers==5.15.0
 huggingface-hub==1.26.1
-tokenizers==0.22.2
+tokenizers==1.0.1
 safetensors==0.8.0
