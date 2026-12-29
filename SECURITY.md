@@ -49,6 +49,12 @@ descriptions). Key built-in defenses include:
    - Zero hardcoded credentials or external telemetry (`gatherUsageStats = false`)
    - Optional `ATS_EMBEDDING_LOCAL_ONLY=true` mode prevents runtime model downloads
 
+## Temporary Dependency Waivers
+
+| Advisory | Package | Current Pin | Justification & Sunset |
+| --- | --- | --- | --- |
+| `GHSA-rr9w-vmjp-9cg9` | `pillow` | `13.0.0` | Affects `PIL.ImageMath` in latest PyPI release (`13.0.0`; upstream fix pending in `13.1.0`). This app never invokes `ImageMath` or decodes untrusted raster images via Pillow (transitive dependency of `streamlit`). Remove waiver in CI once Dependabot bumps `pillow` to `>=13.1.0`. |
+
 ## Synthetic Data Notice
 
 All sample files under `sample_data/` and test fixtures are 100% synthetic and

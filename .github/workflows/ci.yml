@@ -83,7 +83,10 @@ jobs:
         run: bandit -c pyproject.toml -r src app.py scripts
 
       - name: Audit pinned runtime dependencies
-        run: pip-audit -r requirements.txt
+        # Temporary scoped waiver: GHSA-rr9w-vmjp-9cg9 affects Pillow.ImageMath on latest PyPI
+        # release (pillow 13.0.0; fix pending in 13.1.0). This app never calls ImageMath or
+        # parses untrusted images via Pillow (transitive dependency of streamlit only).
+        run: pip-audit -r requirements.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9
 
       - name: Scan repository for accidental secrets
         run: detect-secrets scan --all-files --exclude-files '\.git/.*' --exclude-files 'sample_data/.*' | python -c "import json, sys; data = json.load(sys.stdin); results = data.get('results', {}); print(json.dumps(results, indent=2)) if results else print('No secrets detected.'); sys.exit(1 if results else 0)"

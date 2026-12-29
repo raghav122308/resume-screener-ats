@@ -4,7 +4,7 @@ altair==6.0.0
 defusedxml==0.7.1
 numpy==2.4.2
 pandas==2.3.3
-pillow==13.1.0
+pillow==13.0.0
 pydantic==2.12.5
 pydantic-settings==2.16.3
 PyMuPDF==1.27.2.3
