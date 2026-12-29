@@ -21,8 +21,8 @@ from resume_screener.matching import screen_resumes
 from resume_screener.models import (
     EngineRequested,
     ParsedResume,
-    ScreeningResult,
     ScoringWeights,
+    ScreeningResult,
 )
 from resume_screener.nlp import (
     SentenceTransformerBackend,

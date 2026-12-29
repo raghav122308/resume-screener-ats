@@ -25,6 +25,7 @@ help:
 	@echo "  clean             Remove caches, build artifacts, and temp reports"
 
 install:
+	$(PYTHON) -m pip install --upgrade pip setuptools wheel
 	$(PYTHON) -m pip install -r requirements.txt
 	$(PYTHON) -m pip install --no-deps --no-build-isolation -e .
 
@@ -32,6 +33,7 @@ install-semantic:
 	$(PYTHON) -m pip install -r requirements-semantic.txt
 
 dev:
+	$(PYTHON) -m pip install --upgrade pip setuptools wheel
 	$(PYTHON) -m pip install -r requirements.txt -r requirements-dev.txt
 	$(PYTHON) -m pip install --no-deps --no-build-isolation -e .
 

@@ -66,9 +66,7 @@ def test_dq_checks_detect_rank_gap_and_empty_completed_run(temp_repo: ScreeningR
 
     # Inject a rank continuity defect and an empty completed run.
     with temp_repo.connect() as conn:
-        conn.execute(
-            "UPDATE fact_candidate_scores SET rank_position = 5 WHERE rank_position = 2;"
-        )
+        conn.execute("UPDATE fact_candidate_scores SET rank_position = 5 WHERE rank_position = 2;")
         conn.execute(
             """
             INSERT INTO fact_screening_runs (

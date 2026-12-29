@@ -103,11 +103,11 @@ CREATE INDEX IF NOT EXISTS idx_audit_run_id ON etl_audit_log (run_id);
 CREATE VIEW IF NOT EXISTS vw_latest_rankings AS
 WITH latest_run AS (
     SELECT
-        r.run_id AS run_id,
-        r.job_id AS job_id,
-        r.engine_used AS engine_used,
-        r.shortlist_threshold AS shortlist_threshold,
-        r.executed_at AS executed_at,
+        r.run_id,
+        r.job_id,
+        r.engine_used,
+        r.shortlist_threshold,
+        r.executed_at,
         ROW_NUMBER() OVER (
             PARTITION BY r.job_id
             ORDER BY r.executed_at DESC, r.run_id DESC
@@ -115,22 +115,23 @@ WITH latest_run AS (
     FROM fact_screening_runs AS r
     WHERE r.status = 'COMPLETED'
 )
+
 SELECT
-    lr.run_id AS run_id,
+    lr.run_id,
     j.title AS job_title,
-    lr.engine_used AS engine_used,
-    s.rank_position AS rank_position,
+    lr.engine_used,
+    s.rank_position,
     c.display_label AS candidate_label,
-    c.education_level AS education_level,
-    c.experience_years AS experience_years,
-    s.overall_score AS overall_score,
-    s.required_skill_score AS required_skill_score,
-    s.lexical_score AS lexical_score,
-    s.semantic_score AS semantic_score,
-    s.matched_required_count AS matched_required_count,
-    s.missing_required_count AS missing_required_count,
-    s.is_shortlisted AS is_shortlisted,
-    lr.executed_at AS executed_at
+    c.education_level,
+    c.experience_years,
+    s.overall_score,
+    s.required_skill_score,
+    s.lexical_score,
+    s.semantic_score,
+    s.matched_required_count,
+    s.missing_required_count,
+    s.is_shortlisted,
+    lr.executed_at
 FROM latest_run AS lr
 INNER JOIN dim_jobs AS j
     ON lr.job_id = j.job_id
@@ -143,10 +144,10 @@ WHERE lr.recency_rank = 1;
 CREATE VIEW IF NOT EXISTS vw_skill_gap_summary AS
 SELECT
     j.title AS job_title,
-    g.run_id AS run_id,
-    sk.skill_name AS skill_name,
+    g.run_id,
+    sk.skill_name,
     sk.category AS skill_category,
-    g.requirement_tier AS requirement_tier,
+    g.requirement_tier,
     SUM(CASE WHEN g.match_status = 'matched' THEN 1 ELSE 0 END) AS matched_candidates,
     SUM(CASE WHEN g.match_status = 'missing' THEN 1 ELSE 0 END) AS missing_candidates,
     COUNT(*) AS total_evaluated,

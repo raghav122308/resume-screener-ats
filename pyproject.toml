@@ -40,16 +40,17 @@ dependencies = [
   "defusedxml>=0.7.1,<1.0",
   "numpy>=2.0,<3.0",
   "pandas>=2.2,<3.0",
+  "pillow>=13.0,<14.0",
   "pydantic>=2.10,<3.0",
   "pydantic-settings>=2.6,<3.0",
   "pymupdf>=1.25,<2.0",
-  "pypdf>=5.1,<7.0",
+  "pypdf>=7.2,<8.0",
   "python-docx>=1.1,<2.0",
   "python-dotenv>=1.0,<2.0",
   "rank-bm25>=0.2.2,<1.0",
   "scikit-learn>=1.6,<2.0",
   "scipy>=1.14,<2.0",
-  "streamlit>=1.42,<2.0",
+  "streamlit>=1.69,<2.0",
 ]
 
 [project.optional-dependencies]
@@ -112,13 +113,16 @@ ignore = [
 "tests/**/*.py" = ["S101", "S105", "S106", "S108"]
 "app.py" = ["E402"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["resume_screener", "tests"]
+
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
 line-ending = "lf"
 
 [tool.mypy]
-python_version = "3.11"
+python_version = "3.12"
 strict = true
 warn_unused_configs = true
 warn_redundant_casts = true
@@ -137,6 +141,7 @@ module = [
   "pandas.*",
   "pypdf.*",
   "rank_bm25.*",
+  "rpds.*",
   "sentence_transformers.*",
   "sklearn.*",
   "streamlit.*",

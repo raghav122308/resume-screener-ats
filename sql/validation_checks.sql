@@ -42,7 +42,7 @@ SELECT
     COUNT(*) AS violation_count
 FROM (
     SELECT
-        s.run_id AS run_id,
+        s.run_id,
         COUNT(*) AS score_rows,
         MIN(s.rank_position) AS min_rank,
         MAX(s.rank_position) AS max_rank
@@ -57,8 +57,8 @@ SELECT
     COUNT(*) AS violation_count
 FROM (
     SELECT
-        s.run_id AS run_id,
-        s.candidate_id AS candidate_id,
+        s.run_id,
+        s.candidate_id,
         COUNT(*) AS row_count
     FROM fact_candidate_scores AS s
     GROUP BY s.run_id, s.candidate_id
@@ -119,8 +119,7 @@ SELECT
     'completed_run_without_scores' AS check_name,
     COUNT(*) AS violation_count
 FROM (
-    SELECT
-        r.run_id AS run_id
+    SELECT r.run_id
     FROM fact_screening_runs AS r
     LEFT JOIN fact_candidate_scores AS s
         ON r.run_id = s.run_id

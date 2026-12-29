@@ -39,9 +39,7 @@ def result_to_records(result: ScreeningResult) -> list[dict[str, Any]]:
                 "overall_score": match.scores.overall_score,
                 "similarity_score": match.scores.similarity_score,
                 "semantic_score": (
-                    match.scores.semantic_score
-                    if match.scores.semantic_score is not None
-                    else ""
+                    match.scores.semantic_score if match.scores.semantic_score is not None else ""
                 ),
                 "lexical_score": match.scores.lexical_score,
                 "tfidf_score": match.scores.tfidf_score,

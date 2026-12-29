@@ -55,7 +55,7 @@ def build_score_breakdown_chart(result: ScreeningResult) -> alt.Chart:
         .mark_bar(cornerRadiusEnd=2)
         .encode(
             y=alt.Y("Candidate:N", sort=candidate_order, title=None),
-            x=alt.X("Weighted Points:Q", scale=alt.Scale(domain=[0, 100]), title="Score (0–100)"),
+            x=alt.X("Weighted Points:Q", scale=alt.Scale(domain=[0, 100]), title="Score (0-100)"),
             color=alt.Color(
                 "Component:N",
                 scale=alt.Scale(

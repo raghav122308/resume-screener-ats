@@ -43,7 +43,7 @@ _MIN_YEARS_RE = re.compile(
     re.IGNORECASE,
 )
 _DATE_RANGE_RE = re.compile(
-    r"\b(?P<sm>[A-Za-z]{3,9})?\s*(?P<sy>19\d{2}|20\d{2})\s*(?:-|–|—|to)\s*"
+    r"\b(?P<sm>[A-Za-z]{3,9})?\s*(?P<sy>19\d{2}|20\d{2})\s*(?:-|\u2013|\u2014|to)\s*"
     r"(?:(?P<present>present|current|now)|(?P<em>[A-Za-z]{3,9})?\s*(?P<ey>19\d{2}|20\d{2}))\b",
     re.IGNORECASE,
 )

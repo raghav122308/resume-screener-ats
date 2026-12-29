@@ -88,10 +88,7 @@ def test_parse_job_description_without_headers_falls_back_to_all_skills() -> Non
 @pytest.mark.unit
 def test_experience_interval_merging_avoids_double_counting() -> None:
     ref = datetime(2025, 12, 1, tzinfo=UTC)
-    text = (
-        "Role A: Jan 2021 - Dec 2023\n"
-        "Role B (overlapping): Jun 2022 - Dec 2024\n"
-    )
+    text = "Role A: Jan 2021 - Dec 2023\nRole B (overlapping): Jun 2022 - Dec 2024\n"
     # Union is Jan 2021 - Dec 2024 inclusive = 48 months = 4.0 years (not 5.5).
     assert extract_experience_years(text, reference_date=ref) == 4.0
     assert extract_min_experience_years("At least 3+ years of Python required") == 3.0

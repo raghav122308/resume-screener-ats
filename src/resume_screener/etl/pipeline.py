@@ -171,9 +171,7 @@ def load_screening_result(
             for match in result.matches:
                 # Hash candidate key when blind screening is active so raw names never persist.
                 stored_label = (
-                    f"Candidate #{match.rank:02d}"
-                    if match.is_redacted
-                    else match.display_label
+                    f"Candidate #{match.rank:02d}" if match.is_redacted else match.display_label
                 )
                 cand_id = _upsert_candidate(
                     conn=conn,

@@ -14,8 +14,8 @@ from resume_screener.models import (
     EngineUsed,
     JobDescription,
     ParsedResume,
-    ScreeningResult,
     ScoringWeights,
+    ScreeningResult,
 )
 from resume_screener.nlp.embeddings import (
     EmbeddingBackend,
@@ -125,8 +125,7 @@ def screen_resumes(
         )
 
     resume_texts = [
-        resume.redacted_text if blind_screening else resume.raw_text
-        for resume in resumes
+        resume.redacted_text if blind_screening else resume.raw_text for resume in resumes
     ]
     if active_backend is not None:
         try:

@@ -17,6 +17,7 @@ function Invoke-Step {
 
 switch ($Task) {
     "install" {
+        Invoke-Step "Install build tools" { python -m pip install --upgrade pip setuptools wheel }
         Invoke-Step "Install core dependencies" { python -m pip install -r requirements.txt }
         Invoke-Step "Install package editable" { python -m pip install --no-deps --no-build-isolation -e . }
     }
@@ -24,6 +25,7 @@ switch ($Task) {
         Invoke-Step "Install optional semantic backend" { python -m pip install -r requirements-semantic.txt }
     }
     "dev" {
+        Invoke-Step "Install build tools" { python -m pip install --upgrade pip setuptools wheel }
         Invoke-Step "Install core + dev dependencies" { python -m pip install -r requirements.txt -r requirements-dev.txt }
         Invoke-Step "Install package editable" { python -m pip install --no-deps --no-build-isolation -e . }
     }

@@ -7,7 +7,7 @@ import logging
 
 import fitz
 from pypdf import PdfReader
-from pypdf.errors import PdfReadError
+from pypdf.errors import DeprecationError, PdfReadError
 
 from resume_screener.config import AppSettings, get_settings
 from resume_screener.exceptions import ResumeParsingError
@@ -64,7 +64,7 @@ class PdfParser:
             return "\n".join(chunks)
         except ResumeParsingError:
             raise
-        except (PdfReadError, ValueError, OSError, KeyError) as exc:
+        except (DeprecationError, PdfReadError, ValueError, OSError, KeyError) as exc:
             logger.debug("pypdf extraction failed for %s: %s", filename, exc)
             return ""
 

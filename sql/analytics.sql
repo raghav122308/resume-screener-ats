@@ -2,13 +2,13 @@
 
 -- 1. Latest candidate leaderboard across all jobs
 SELECT
-    lr.job_title AS job_title,
-    lr.rank_position AS rank_position,
-    lr.candidate_label AS candidate_label,
-    lr.overall_score AS overall_score,
-    lr.required_skill_score AS required_skill_score,
-    lr.engine_used AS engine_used,
-    lr.is_shortlisted AS is_shortlisted
+    lr.job_title,
+    lr.rank_position,
+    lr.candidate_label,
+    lr.overall_score,
+    lr.required_skill_score,
+    lr.engine_used,
+    lr.is_shortlisted
 FROM vw_latest_rankings AS lr
 ORDER BY lr.executed_at DESC, lr.job_title ASC, lr.rank_position ASC;
 
@@ -28,8 +28,8 @@ ORDER BY candidate_count DESC;
 
 -- 3. Top required skill gaps across all evaluated roles
 SELECT
-    g.skill_name AS skill_name,
-    g.skill_category AS skill_category,
+    g.skill_name,
+    g.skill_category,
     SUM(g.missing_candidates) AS total_missing,
     SUM(g.total_evaluated) AS total_evaluated,
     ROUND(100.0 * SUM(g.missing_candidates) / SUM(g.total_evaluated), 1) AS overall_gap_pct
@@ -41,7 +41,7 @@ LIMIT 15;
 
 -- 4. Engine performance comparison
 SELECT
-    r.engine_used AS engine_used,
+    r.engine_used,
     COUNT(DISTINCT r.run_id) AS run_count,
     ROUND(AVG(s.overall_score), 2) AS avg_overall_score,
     ROUND(AVG(s.is_shortlisted) * 100.0, 1) AS shortlist_rate_pct
